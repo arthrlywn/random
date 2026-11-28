@@ -108,6 +108,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "3.1.0",
+          "buildVersion": "10",
+          "date": "2026-11-29",
+          "size": 11073560,
+          "downloadURL": "https://raw.githubusercontent.com/arthrlywn/random/main/groovy_3.1.0.ipa?v=3.1.0",
+          "localizedDescription": "Latest Groovy Music build.",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "3.0.0",
           "buildVersion": "9",
           "date": "2026-11-28",
