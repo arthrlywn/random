@@ -21,7 +21,7 @@
         {
           "version": "0.2.1",
           "buildVersion": "12",
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "size": 9521436,
           "downloadURL": "https://raw.githubusercontent.com/arthrlywn/random/main/almanac_0.2.1.ipa?v=0.2.1",
           "localizedDescription": "Latest build.",
@@ -111,7 +111,7 @@
           "version": "3.1.0",
           "buildVersion": "10",
           "date": "2026-11-29",
-          "size": 11073560,
+          "size": 11074194,
           "downloadURL": "https://raw.githubusercontent.com/arthrlywn/random/main/groovy_3.1.0.ipa?v=3.1.0",
           "localizedDescription": "Latest Groovy Music build.",
           "minOSVersion": "16.0"
@@ -141,8 +141,8 @@
         {
           "version": "0.7.1",
           "buildVersion": "9",
-          "date": "2026-11-28",
-          "size": 13950236,
+          "date": "2026-11-29",
+          "size": 13963611,
           "downloadURL": "https://raw.githubusercontent.com/arthrlywn/random/main/wakepoint_0.7.1.ipa?v=0.7.1",
           "localizedDescription": "Latest WakePoint build.",
           "minOSVersion": "16.0"
