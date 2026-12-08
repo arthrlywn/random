@@ -22,7 +22,7 @@
           "version": "0.2.2",
           "buildVersion": "13",
           "date": "2026-12-08",
-          "size": 9528035,
+          "size": 9532340,
           "downloadURL": "https://raw.githubusercontent.com/arthrlywn/random/main/almanac_0.2.2.ipa?v=0.2.2",
           "localizedDescription": "Latest build.",
           "minOSVersion": "16.0"
@@ -81,15 +81,13 @@
           "localizedDescription": "Latest build.",
           "minOSVersion": "16.0"
         }
-      ],
-      "versionDescription": "Latest YouMod build.",
-      "screenshotURLs": []
+      ]
     },
     {
       "name": "YouTube (YouMod)",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "arthrlywn",
-      "subtitle": "YouTube with YouMod tweaks · YouMod 2.0.0",
+      "subtitle": "YouTube with YouMod tweaks \u00b7 YouMod 2.0.0",
       "localizedDescription": "YouTube with YouMod tweaks pre-injected.",
       "iconURL": "https://raw.githubusercontent.com/arthrlywn/YouMod/main/Icon.png",
       "tintColor": "#FF0000",
@@ -102,7 +100,9 @@
           "downloadURL": "https://github.com/arthrlywn/YouMod/releases/download/youmod-ipa10/YouMod_21.49.5_v2.0.0.ipa",
           "localizedDescription": "Latest YouMod build.",
           "size": 137767841,
-          "buildNumber": "21495"
+          "buildNumber": "21495",
+          "buildVersion": "21495",
+          "minOSVersion": "16.0"
         },
         {
           "version": "21.47.6",
@@ -114,13 +114,9 @@
           "minOSVersion": "16.0"
         }
       ],
-      "versionDescription": "Latest YouMod build.",
-      "screenshotURLs": [],
       "version": "21.49.5",
-      "versionDate": "2026-12-08",
       "downloadURL": "https://github.com/arthrlywn/YouMod/releases/download/youmod-ipa10/YouMod_21.49.5_v2.0.0.ipa",
-      "size": 137767841,
-      "buildNumber": "21495"
+      "size": 137767841
     },
     {
       "name": "Groovy Music",
@@ -160,9 +156,7 @@
           "localizedDescription": "Latest Groovy Music build.",
           "minOSVersion": "16.0"
         }
-      ],
-      "versionDescription": "Latest YouMod build.",
-      "screenshotURLs": []
+      ]
     },
     {
       "name": "WakePoint",
@@ -184,9 +178,7 @@
           "localizedDescription": "Latest WakePoint build.",
           "minOSVersion": "16.0"
         }
-      ],
-      "versionDescription": "Latest YouMod build.",
-      "screenshotURLs": []
+      ]
     }
   ],
   "sourceURL": "https://raw.githubusercontent.com/arthrlywn/random/main/apps.json",
