@@ -111,11 +111,20 @@
       "developerName": "arthrlywn",
       "subtitle": "A music player for Android and iOS",
       "localizedDescription": "Groovy Music is a music player built with Flutter, available on Android and iOS.",
-      "iconURL": "https://raw.githubusercontent.com/arthrlywn/random/main/icon.png",
+      "iconURL": "https://raw.githubusercontent.com/leywino/groovy_music_player/main/assets/images/logo.png",
       "tintColor": "#4F8EF7",
       "category": "music",
       "screenshots": [],
       "versions": [
+        {
+          "version": "3.2.0",
+          "buildVersion": "11",
+          "date": "2026-12-08",
+          "size": 11091429,
+          "downloadURL": "https://raw.githubusercontent.com/arthrlywn/random/main/groovy_3.2.0.ipa?v=3.2.0",
+          "localizedDescription": "Latest Groovy Music build.",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "3.1.0",
           "buildVersion": "10",
