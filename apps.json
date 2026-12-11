@@ -179,6 +179,28 @@
           "minOSVersion": "16.0"
         }
       ]
+    },
+    {
+      "name": "Outpost",
+      "bundleIdentifier": "com.leywin.outpost",
+      "developerName": "arthrlywn",
+      "subtitle": "Use your iPhone as a wireless speaker for your PC",
+      "localizedDescription": "Outpost streams your Linux PC's audio over the local network to this device with very low latency, turning it into a wireless speaker. Start listening in the app, then run the Outpost sender on your PC and it finds your device automatically.",
+      "iconURL": "https://raw.githubusercontent.com/arthrlywn/random/main/icon.png",
+      "tintColor": "#4F8EF7",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-11",
+          "size": 7049256,
+          "downloadURL": "https://raw.githubusercontent.com/arthrlywn/random/main/outpost_1.0.0.ipa?v=1.0.0",
+          "localizedDescription": "Latest Outpost build.",
+          "minOSVersion": "16.0"
+        }
+      ]
     }
   ],
   "sourceURL": "https://raw.githubusercontent.com/arthrlywn/random/main/apps.json",
