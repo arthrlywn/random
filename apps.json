@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.5.0",
+          "buildVersion": "19",
+          "date": "2026-12-14",
+          "size": 10484092,
+          "downloadURL": "https://raw.githubusercontent.com/arthrlywn/random/main/almanac_0.5.0.ipa?v=0.5.0",
+          "localizedDescription": "Latest build.",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.4.1",
           "buildVersion": "18",
           "date": "2026-12-14",
